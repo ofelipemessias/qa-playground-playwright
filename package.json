@@ -1,0 +1,19 @@
+{
+  "name": "qa-playground-playwright",
+  "version": "1.0.0",
+  "description": "Testes E2E com Playwright + TypeScript nos níveis 1 e 2 do QA Playground",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:nivel1": "playwright test tests/nivel-1-iniciante",
+    "test:nivel2": "playwright test tests/nivel-2-intermediario",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.0.0"
+  }
+}
